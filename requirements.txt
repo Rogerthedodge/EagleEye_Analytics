@@ -1,0 +1,6 @@
+pandas
+matplotlib
+mplsoccer
+reportlab
+google-genai
+python-dotenv
