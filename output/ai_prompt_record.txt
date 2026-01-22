@@ -1,0 +1,9 @@
+
+=== RECORD: match_data.csv ===
+Player: Roger
+Generated: 2026-01-21 22:30:18.600958
+--- Full Prompt ---
+Act as a professional soccer coach. Based on these stats for a high school midfielder named Roger: {'Total Actions': 20, 'Total Passes': 13, 'Pass Accuracy': '76.9%', 'Tackles Won': '2 / 3'}, provide 3 sentences of constructive tactical feedback. Focus on passing efficiency and defensive contribution.
+--- AI Response ---
+Roger, your 77% passing accuracy shows a strong tactical foundation, but I want to see you demand the ball more often to increase your total actions and exert more influence over the game's rhythm. To improve efficiency, focus on checking your shoulders before receiving so you can prioritize higher-percentage distributions and reduce unforced turnovers in the middle third. Your defensive work rate is impressive with a high tackle success rate, so continue using that physical intensity to disrupt the opponent's transition and protect the backline.
+----------------------------------------

@@ -11,7 +11,7 @@ def get_tactical_analysis(stats_dict, player_name="Player"):
 
     if not api_key:
         print("[WARN] GOOGLE_API_KEY not found. Using Mock AI Response.")
-        return mock_response()
+        return mock_response(), "No API Key provided - Mock Mode"
 
     try:
         # Initialize the new SDK client
@@ -29,11 +29,16 @@ def get_tactical_analysis(stats_dict, player_name="Player"):
             model='gemini-3-flash-preview',
             contents=prompt
         )
-        return response.text
+        return response.text, prompt
     
     except Exception as e:
         print(f"[ERROR] AI Connection failed: {e}")
-        return mock_response()
+        # Need to reconstruct prompt or pass generic specific failure message if prompt building failed before try block (unlikely here) 
+        # But prompt is defined inside try block before this exception catching generally, 
+        # unless client init fails. 
+        # Safer to return "N/A" if prompt isn't defined yet, but here prompt is defined before network call.
+        # However, if api_key check fails (lines 11-14), it returns early.
+        return mock_response(), "AI Connection Error: " + str(e)
 
 def mock_response():
     return (

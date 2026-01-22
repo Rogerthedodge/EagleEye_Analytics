@@ -24,7 +24,8 @@ This project implements a complete, modular Python library (`EagleEye_Analytics`
 
 **Tech Stack:**
 *   Python 3.12+
-*   `mplsoccer` & `matplotlib`
+*   `mplsoccer` 
+*   `matplotlib`
 *   `pandas`
 *   `reportlab`
 *   `google-genai`
