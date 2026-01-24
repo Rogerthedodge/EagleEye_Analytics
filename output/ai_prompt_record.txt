@@ -7,3 +7,129 @@ Act as a professional soccer coach. Based on these stats for a high school midfi
 --- AI Response ---
 Roger, your 77% passing accuracy shows a strong tactical foundation, but I want to see you demand the ball more often to increase your total actions and exert more influence over the game's rhythm. To improve efficiency, focus on checking your shoulders before receiving so you can prioritize higher-percentage distributions and reduce unforced turnovers in the middle third. Your defensive work rate is impressive with a high tackle success rate, so continue using that physical intensity to disrupt the opponent's transition and protect the backline.
 ----------------------------------------
+
+=== RECORD: match_data.csv ===
+Player: Roger
+Generated: 2026-01-23 20:34:40.221441
+--- Full Prompt ---
+Act as a professional soccer coach analyzing match data.
+
+Player: Roger (High School Midfielder)
+
+FIELD COORDINATES:
+- X-axis: 0 (own goal) to 120 (opponent goal)
+- Y-axis: 0 (left sideline) to 80 (right sideline)
+- Center of field: X=60, Y=40
+
+RAW MATCH DATA:
+[{'Time': 5, 'Event': 'Pass', 'X': 40, 'Y': 40, 'End_X': 60.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 8, 'Event': 'Pass', 'X': 50, 'Y': 30, 'End_X': 70.0, 'End_Y': 70.0, 'Outcome': 'Success'}, {'Time': 12, 'Event': 'Tackle', 'X': 30, 'Y': 40, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 15, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 100.0, 'End_Y': 40.0, 'Outcome': 'Fail'}, {'Time': 22, 'Event': 'Pass', 'X': 45, 'Y': 10, 'End_X': 55.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 28, 'Event': 'Dribble', 'X': 50, 'Y': 40, 'End_X': 65.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 29, 'Event': 'Pass', 'X': 65, 'Y': 45, 'End_X': 90.0, 'End_Y': 50.0, 'Outcome': 'Success'}, {'Time': 33, 'Event': 'Tackle', 'X': 35, 'Y': 60, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Fail'}, {'Time': 41, 'Event': 'Pass', 'X': 55, 'Y': 50, 'End_X': 85.0, 'End_Y': 10.0, 'Outcome': 'Success'}, {'Time': 45, 'Event': 'Shot', 'X': 105, 'Y': 40, 'End_X': 120.0, 'End_Y': 38.0, 'Outcome': 'Saved'}, {'Time': 52, 'Event': 'Pass', 'X': 30, 'Y': 20, 'End_X': 40.0, 'End_Y': 30.0, 'Outcome': 'Success'}, {'Time': 55, 'Event': 'Pass', 'X': 60, 'Y': 60, 'End_X': 65.0, 'End_Y': 75.0, 'Outcome': 'Fail'}, {'Time': 60, 'Event': 'Interception', 'X': 40, 'Y': 50, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 62, 'Event': 'Pass', 'X': 40, 'Y': 50, 'End_X': 70.0, 'End_Y': 40.0, 'Outcome': 'Success'}, {'Time': 68, 'Event': 'Pass', 'X': 80, 'Y': 10, 'End_X': 75.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 75, 'Event': 'Tackle', 'X': 25, 'Y': 35, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 78, 'Event': 'Pass', 'X': 30, 'Y': 35, 'End_X': 90.0, 'End_Y': 70.0, 'Outcome': 'Fail'}, {'Time': 82, 'Event': 'Pass', 'X': 50, 'Y': 50, 'End_X': 55.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 85, 'Event': 'Dribble', 'X': 70, 'Y': 20, 'End_X': 80.0, 'End_Y': 10.0, 'Outcome': 'Fail'}, {'Time': 89, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 110.0, 'End_Y': 40.0, 'Outcome': 'Success'}]
+
+Please analyze:
+1. Movement patterns and coverage area (which zones did the player operate in?)
+2. Passing success rate by field position (where were successful/failed passes made?)
+3. Defensive contribution and positioning
+4. Tactical recommendations for improvement
+
+Provide 4-5 sentences of constructive feedback.
+--- AI Response ---
+None
+----------------------------------------
+
+=== RECORD: match_data.csv ===
+Player: Roger
+Generated: 2026-01-23 21:07:40.429863
+--- Full Prompt ---
+AI Connection Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+--- AI Response ---
+AI COACH (OFFLINE MODE): Great job on the pass completion rate! Try to scan the field more before receiving the ball to improve forward play. Work on your defensive positioning to intercept more passes in the middle third.
+----------------------------------------
+
+=== RECORD: match_data.csv ===
+Player: Roger
+Generated: 2026-01-23 21:09:23.930480
+--- Full Prompt ---
+Act as a professional soccer coach analyzing match data.
+
+Player: Roger (High School Midfielder)
+
+FIELD COORDINATES:
+- X-axis: 0 (own goal) to 120 (opponent goal)
+- Y-axis: 0 (left sideline) to 80 (right sideline)
+- Center of field: X=60, Y=40
+
+RAW MATCH DATA:
+[{'Time': 5, 'Event': 'Pass', 'X': 40, 'Y': 40, 'End_X': 60.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 8, 'Event': 'Pass', 'X': 50, 'Y': 30, 'End_X': 70.0, 'End_Y': 70.0, 'Outcome': 'Success'}, {'Time': 12, 'Event': 'Tackle', 'X': 30, 'Y': 40, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 15, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 100.0, 'End_Y': 40.0, 'Outcome': 'Fail'}, {'Time': 22, 'Event': 'Pass', 'X': 45, 'Y': 10, 'End_X': 55.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 28, 'Event': 'Dribble', 'X': 50, 'Y': 40, 'End_X': 65.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 29, 'Event': 'Pass', 'X': 65, 'Y': 45, 'End_X': 90.0, 'End_Y': 50.0, 'Outcome': 'Success'}, {'Time': 33, 'Event': 'Tackle', 'X': 35, 'Y': 60, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Fail'}, {'Time': 41, 'Event': 'Pass', 'X': 55, 'Y': 50, 'End_X': 85.0, 'End_Y': 10.0, 'Outcome': 'Success'}, {'Time': 45, 'Event': 'Shot', 'X': 105, 'Y': 40, 'End_X': 120.0, 'End_Y': 38.0, 'Outcome': 'Saved'}, {'Time': 52, 'Event': 'Pass', 'X': 30, 'Y': 20, 'End_X': 40.0, 'End_Y': 30.0, 'Outcome': 'Success'}, {'Time': 55, 'Event': 'Pass', 'X': 60, 'Y': 60, 'End_X': 65.0, 'End_Y': 75.0, 'Outcome': 'Fail'}, {'Time': 60, 'Event': 'Interception', 'X': 40, 'Y': 50, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 62, 'Event': 'Pass', 'X': 40, 'Y': 50, 'End_X': 70.0, 'End_Y': 40.0, 'Outcome': 'Success'}, {'Time': 68, 'Event': 'Pass', 'X': 80, 'Y': 10, 'End_X': 75.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 75, 'Event': 'Tackle', 'X': 25, 'Y': 35, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 78, 'Event': 'Pass', 'X': 30, 'Y': 35, 'End_X': 90.0, 'End_Y': 70.0, 'Outcome': 'Fail'}, {'Time': 82, 'Event': 'Pass', 'X': 50, 'Y': 50, 'End_X': 55.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 85, 'Event': 'Dribble', 'X': 70, 'Y': 20, 'End_X': 80.0, 'End_Y': 10.0, 'Outcome': 'Fail'}, {'Time': 89, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 110.0, 'End_Y': 40.0, 'Outcome': 'Success'}]
+
+Please analyze:
+1. Movement patterns and coverage area (which zones did the player operate in?)
+2. Passing success rate by field position (where were successful/failed passes made?)
+3. Defensive contribution and positioning
+4. Tactical recommendations for improvement
+
+Provide 4-5 sentences of constructive feedback.
+--- AI Response ---
+### Match Analysis: Roger (Central Midfielder)
+
+#### 1. Movement Patterns and Coverage Area
+Roger demonstrated a classic "box-to-box" work rate, operating primarily in the central corridor between **X=30 and X=70**. His heatmap shows high activity in the defensive half during the first and third quarters of the match, with a noticeable tendency to drift toward the left flank (**Y=10 to 30**) when initiating build-up play. While he covered significant ground, his presence in the opponent's "Zone 14" (the area just outside the penalty box) was late-arriving but effective, as evidenced by his shot at the 45th minute and his key pass at the 89th.
+
+#### 2. Passing Success Rate by Field Position
+Roger finished with a **75% passing accuracy (9/12)**. 
+*   **Defensive/Middle Third:** He was nearly flawless in short-to-medium distribution, successfully linking the defense to the attack (e.g., successful passes at 5', 22', 52', and 62'). 
+*   **Final Third:** His success rate dropped when attempting high-risk "killer balls." He struggled with long-range verticality (fails at 15' and 78'), though he redeemed this with a vital successful pass into the box at the 89th minute. His lateral switches to the wings (8' and 41') were his most effective progressive actions.
+
+#### 3. Defensive Contribution and Positioning
+Roger showed strong defensive discipline, recording **3 successful defensive interventions** (2 tackles, 1 interception) out of 4 attempts. His positioning was proactive; he won the ball deep in his own half (**X=25 to 40**) and immediately looked to transition. His one failed tackle (33') occurred in a wide right position, suggesting he is less comfortable defending in 1v1 scenarios in wide areas compared to his solid central screening.
+
+#### 4. Tactical Recommendations
+*   **Refine Long-Ball Decision Making:** Roger has the vision for long passes, but the failure at the 78th minute (X=30 to 90) suggests he sometimes forces the "hero ball" from too deep. He should prioritize shorter combinations to move the block higher before attempting the final pass.
+*   **Final Third Composure:** At the 85th minute, a failed dribble in the attacking third led to a turnover. Roger should look to "set and support" in these areas rather than taking on defenders 1v1, utilizing his passing strength instead.
+*   **Right-Side Coverage:** His data shows a heavy tilt toward the left (Y=10-40). Working on his scanning to identify switches to the right-wing earlier will make the team's attack less predictable.
+
+---
+
+### Coach's Feedback
+"Roger, your work rate and ability to win the ball in our defensive third were essential today; that interception at the 60th minute showed great reading of the game. You are highly effective at transitioning the ball into the middle third, but I want to see you simplify your game when you're deep in our half—avoid the 60-yard 'home run' pass and keep us moving through the phases. Your vision at the 89th minute to find a teammate in the box was elite, so focus on getting into those advanced central positions more frequently. Let's work on your 1v1 defensive footwork for those moments you're pulled out wide to help the fullbacks."
+----------------------------------------
+
+=== RECORD: match_data.csv ===
+Player: Roger
+Generated: 2026-01-23 21:19:11.918882
+--- Full Prompt ---
+Act as a professional soccer coach analyzing match data.
+
+Player: Roger (High School Midfielder)
+
+FIELD COORDINATES:
+- X-axis: 0 (own goal) to 120 (opponent goal)
+- Y-axis: 0 (left sideline) to 80 (right sideline)
+- Center of field: X=60, Y=40
+
+RAW MATCH DATA:
+[{'Time': 5, 'Event': 'Pass', 'X': 40, 'Y': 40, 'End_X': 60.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 8, 'Event': 'Pass', 'X': 50, 'Y': 30, 'End_X': 70.0, 'End_Y': 70.0, 'Outcome': 'Success'}, {'Time': 12, 'Event': 'Tackle', 'X': 30, 'Y': 40, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 15, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 100.0, 'End_Y': 40.0, 'Outcome': 'Fail'}, {'Time': 22, 'Event': 'Pass', 'X': 45, 'Y': 10, 'End_X': 55.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 28, 'Event': 'Dribble', 'X': 50, 'Y': 40, 'End_X': 65.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 29, 'Event': 'Pass', 'X': 65, 'Y': 45, 'End_X': 90.0, 'End_Y': 50.0, 'Outcome': 'Success'}, {'Time': 33, 'Event': 'Tackle', 'X': 35, 'Y': 60, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Fail'}, {'Time': 41, 'Event': 'Pass', 'X': 55, 'Y': 50, 'End_X': 85.0, 'End_Y': 10.0, 'Outcome': 'Success'}, {'Time': 45, 'Event': 'Shot', 'X': 105, 'Y': 40, 'End_X': 120.0, 'End_Y': 38.0, 'Outcome': 'Saved'}, {'Time': 52, 'Event': 'Pass', 'X': 30, 'Y': 20, 'End_X': 40.0, 'End_Y': 30.0, 'Outcome': 'Success'}, {'Time': 55, 'Event': 'Pass', 'X': 60, 'Y': 60, 'End_X': 65.0, 'End_Y': 75.0, 'Outcome': 'Fail'}, {'Time': 60, 'Event': 'Interception', 'X': 40, 'Y': 50, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 62, 'Event': 'Pass', 'X': 40, 'Y': 50, 'End_X': 70.0, 'End_Y': 40.0, 'Outcome': 'Success'}, {'Time': 68, 'Event': 'Pass', 'X': 80, 'Y': 10, 'End_X': 75.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 75, 'Event': 'Tackle', 'X': 25, 'Y': 35, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 78, 'Event': 'Pass', 'X': 30, 'Y': 35, 'End_X': 90.0, 'End_Y': 70.0, 'Outcome': 'Fail'}, {'Time': 82, 'Event': 'Pass', 'X': 50, 'Y': 50, 'End_X': 55.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 85, 'Event': 'Dribble', 'X': 70, 'Y': 20, 'End_X': 80.0, 'End_Y': 10.0, 'Outcome': 'Fail'}, {'Time': 89, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 110.0, 'End_Y': 40.0, 'Outcome': 'Success'}]
+
+Provide 4-5 sentences of constructive feedback.
+--- AI Response ---
+Roger, you demonstrated excellent vision and range as a deep-lying playmaker, particularly with your ability to progress the ball into the final third as shown by your clinical 89th-minute pass. Your defensive work rate was a highlight of the match, with several successful tackles and a key interception in our own half proving your discipline in protecting the backline. However, we need to refine your decision-making on high-risk long balls, as your unsuccessful vertical attempts at the 15th and 78th minutes resulted in lost possession during critical transition phases. Additionally, focus on ball security in wide areas late in the game to avoid turnovers like the one at the 85th minute when the team is fatigued. Overall, your ability to switch the point of attack is a massive asset, so keep looking for those progressive lanes while prioritizing high-percentage retention passes to control the match tempo.
+----------------------------------------
+
+=== RECORD: match_data.csv ===
+Player: Roger
+Generated: 2026-01-23 21:23:51.301947
+--- Full Prompt ---
+Act as a professional soccer coach analyzing match data.
+
+Player: Roger (High School Midfielder)
+
+FIELD COORDINATES:
+- X-axis: 0 (own goal) to 120 (opponent goal)
+- Y-axis: 0 (left sideline) to 80 (right sideline)
+- Center of field: X=60, Y=40
+
+RAW MATCH DATA:
+[{'Time': 5, 'Event': 'Pass', 'X': 40, 'Y': 40, 'End_X': 60.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 8, 'Event': 'Pass', 'X': 50, 'Y': 30, 'End_X': 70.0, 'End_Y': 70.0, 'Outcome': 'Success'}, {'Time': 12, 'Event': 'Tackle', 'X': 30, 'Y': 40, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 15, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 100.0, 'End_Y': 40.0, 'Outcome': 'Fail'}, {'Time': 22, 'Event': 'Pass', 'X': 45, 'Y': 10, 'End_X': 55.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 28, 'Event': 'Dribble', 'X': 50, 'Y': 40, 'End_X': 65.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 29, 'Event': 'Pass', 'X': 65, 'Y': 45, 'End_X': 90.0, 'End_Y': 50.0, 'Outcome': 'Success'}, {'Time': 33, 'Event': 'Tackle', 'X': 35, 'Y': 60, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Fail'}, {'Time': 41, 'Event': 'Pass', 'X': 55, 'Y': 50, 'End_X': 85.0, 'End_Y': 10.0, 'Outcome': 'Success'}, {'Time': 45, 'Event': 'Shot', 'X': 105, 'Y': 40, 'End_X': 120.0, 'End_Y': 38.0, 'Outcome': 'Saved'}, {'Time': 52, 'Event': 'Pass', 'X': 30, 'Y': 20, 'End_X': 40.0, 'End_Y': 30.0, 'Outcome': 'Success'}, {'Time': 55, 'Event': 'Pass', 'X': 60, 'Y': 60, 'End_X': 65.0, 'End_Y': 75.0, 'Outcome': 'Fail'}, {'Time': 60, 'Event': 'Interception', 'X': 40, 'Y': 50, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 62, 'Event': 'Pass', 'X': 40, 'Y': 50, 'End_X': 70.0, 'End_Y': 40.0, 'Outcome': 'Success'}, {'Time': 68, 'Event': 'Pass', 'X': 80, 'Y': 10, 'End_X': 75.0, 'End_Y': 20.0, 'Outcome': 'Success'}, {'Time': 75, 'Event': 'Tackle', 'X': 25, 'Y': 35, 'End_X': nan, 'End_Y': nan, 'Outcome': 'Success'}, {'Time': 78, 'Event': 'Pass', 'X': 30, 'Y': 35, 'End_X': 90.0, 'End_Y': 70.0, 'Outcome': 'Fail'}, {'Time': 82, 'Event': 'Pass', 'X': 50, 'Y': 50, 'End_X': 55.0, 'End_Y': 45.0, 'Outcome': 'Success'}, {'Time': 85, 'Event': 'Dribble', 'X': 70, 'Y': 20, 'End_X': 80.0, 'End_Y': 10.0, 'Outcome': 'Fail'}, {'Time': 89, 'Event': 'Pass', 'X': 60, 'Y': 40, 'End_X': 110.0, 'End_Y': 40.0, 'Outcome': 'Success'}]
+
+Provide 4-5 sentences of constructive feedback.
+--- AI Response ---
+Roger, your 77% passing accuracy and high work rate demonstrate that you are becoming the reliable engine of our midfield. I’m particularly impressed with your defensive discipline, as your successful tackles and interceptions in the defensive half (X: 25-40) were crucial in breaking up opposition momentum. While your distribution is generally strong, you need to improve the weight and decision-making on high-risk vertical passes—specifically those attempted at the 15 and 78-minute marks—to avoid unnecessary turnovers during transition. Additionally, look to release the ball more quickly in the final third rather than over-dribbling late in the game, as keeping the play simple will help us maintain pressure on their backline. Keep building on the vision you showed with that brilliant 89th-minute line-breaking pass; that’s the elite distribution we need from you every match.
+----------------------------------------

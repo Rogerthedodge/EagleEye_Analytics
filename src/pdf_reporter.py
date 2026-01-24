@@ -51,6 +51,10 @@ def create_report(stats, heatmap_path, passmap_path, ai_text, profile_img=None, 
     c.setFont("Helvetica-Oblique", 11)
     text_object = c.beginText(50, text_start_y - 20)
     
+    # Handle None or empty AI text
+    if not ai_text:
+        ai_text = "AI analysis unavailable."
+        
     words = ai_text.split()
     line = ""
     for word in words:

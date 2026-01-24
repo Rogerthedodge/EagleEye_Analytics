@@ -113,7 +113,11 @@ def main():
     visualizer.create_passmap(df, passmap_path)
 
     # 7. Get AI Feedback
-    ai_feedback, ai_prompt = ai_coach.get_tactical_analysis(stats, player_name=player_name)
+    ai_feedback, ai_prompt = ai_coach.get_tactical_analysis(
+        stats_dict=stats, 
+        raw_data=df.to_dict('records'), 
+        player_name=player_name
+    )
     print(f"\n[AI COACH SAYS]:\n{ai_feedback}\n")
     
     # Save prompt record

@@ -5,7 +5,15 @@ from dotenv import load_dotenv
 # Load environment variables explicitly from .env.local
 load_dotenv('.env.local')
 
-def get_tactical_analysis(stats_dict, player_name="Player"):
+def get_tactical_analysis(stats_dict=None, raw_data=None, player_name="Player"):
+    """
+    Get tactical analysis from AI coach.
+    
+    Args:
+        stats_dict: Dictionary containing aggregated statistics (optional, fallback)
+        raw_data: List of raw event data dictionaries (preferred for detailed analysis)
+        player_name: Name of the player
+    """
     print("[INFO] Contacting AI Coach...")
     api_key = os.getenv('GOOGLE_API_KEY')
 
@@ -18,10 +26,14 @@ def get_tactical_analysis(stats_dict, player_name="Player"):
         client = genai.Client(api_key=api_key)
 
         prompt = (
-            "Act as a professional soccer coach. "
-            f"Based on these stats for a high school midfielder named {player_name}: {stats_dict}, "
-            "provide 3 sentences of constructive tactical feedback. "
-            "Focus on passing efficiency and defensive contribution."
+                "Act as a professional soccer coach analyzing match data.\n\n"
+                f"Player: {player_name} (High School Midfielder)\n\n"
+                "FIELD COORDINATES:\n"
+                "- X-axis: 0 (own goal) to 120 (opponent goal)\n"
+                "- Y-axis: 0 (left sideline) to 80 (right sideline)\n"
+                "- Center of field: X=60, Y=40\n\n"
+                f"RAW MATCH DATA:\n{raw_data}\n\n"
+                "Provide 4-5 sentences of constructive feedback."
         )
 
         # Generate content using the new method signature
@@ -33,11 +45,6 @@ def get_tactical_analysis(stats_dict, player_name="Player"):
     
     except Exception as e:
         print(f"[ERROR] AI Connection failed: {e}")
-        # Need to reconstruct prompt or pass generic specific failure message if prompt building failed before try block (unlikely here) 
-        # But prompt is defined inside try block before this exception catching generally, 
-        # unless client init fails. 
-        # Safer to return "N/A" if prompt isn't defined yet, but here prompt is defined before network call.
-        # However, if api_key check fails (lines 11-14), it returns early.
         return mock_response(), "AI Connection Error: " + str(e)
 
 def mock_response():
